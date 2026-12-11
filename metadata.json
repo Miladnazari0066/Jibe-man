@@ -1,0 +1,6 @@
+{
+  "name": "Jib-e Man",
+  "description": "Bilingual Persian & English personal finance, daily safe-to-spend, transaction ledger, budgets, goals, and commitments manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
